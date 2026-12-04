@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="190" viewBox="0 0 760 190" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <rect width="760" height="190" rx="12" fill="#ffffff" stroke="#d0d7de"/>
+  <g stroke="#57606a" stroke-width="2">
+    <path d="M184 90 H202"/>
+    <path d="M368 90 H386"/>
+    <path d="M552 90 H570"/>
+  </g>
+  <g fill="#57606a">
+    <path d="M208 90 l-10 -6 v12 z"/>
+    <path d="M392 90 l-10 -6 v12 z"/>
+    <path d="M576 90 l-10 -6 v12 z"/>
+  </g>
+  <g text-anchor="middle" fill="#1f2328">
+    <rect x="24" y="40" width="160" height="100" rx="10" fill="#f6f8fa" stroke="#57606a" stroke-width="2"/>
+    <text x="104" y="72" font-size="16" font-weight="600">1. Way back</text>
+    <text x="104" y="98" font-size="12">phone on Wi-Fi,</text>
+    <text x="104" y="116" font-size="12">router page open</text>
+
+    <rect x="208" y="40" width="160" height="100" rx="10" fill="#dafbe1" stroke="#1a7f37" stroke-width="2"/>
+    <text x="288" y="72" font-size="16" font-weight="600">2. Pi-hole DHCP</text>
+    <text x="288" y="98" font-size="12">enable it, check</text>
+    <text x="288" y="116" font-size="12">port 67</text>
+
+    <rect x="392" y="40" width="160" height="100" rx="10" fill="#fff4e5" stroke="#bc4c00" stroke-width="2"/>
+    <text x="472" y="72" font-size="16" font-weight="600">3. Router DHCP</text>
+    <text x="472" y="98" font-size="12">turn it off</text>
+    <text x="472" y="116" font-size="12">right away</text>
+
+    <rect x="576" y="40" width="160" height="100" rx="10" fill="#ddf4ff" stroke="#0969da" stroke-width="2"/>
+    <text x="656" y="72" font-size="16" font-weight="600">4. Devices</text>
+    <text x="656" y="98" font-size="12">renew the IP,</text>
+    <text x="656" y="116" font-size="12">DNS = the Pi</text>
+
+    <text x="380" y="171" font-size="13" fill="#cf222e">Never turn off the router DHCP before Pi-hole DHCP is running.</text>
+  </g>
+</svg>

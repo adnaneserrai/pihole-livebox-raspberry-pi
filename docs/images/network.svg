@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="400" viewBox="0 0 760 400" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <rect width="760" height="400" rx="12" fill="#ffffff" stroke="#d0d7de"/>
+  <g stroke="#57606a" stroke-width="2" fill="none">
+    <path d="M380 74 V116"/>
+    <path d="M300 180 L190 262"/>
+    <path d="M460 180 L570 262"/>
+  </g>
+  <path d="M296 326 H464" stroke="#1a7f37" stroke-width="2" stroke-dasharray="6 5" fill="none"/>
+  <path d="M464 326 l-12 -6 v12 z" fill="#1a7f37"/>
+  <g text-anchor="middle" fill="#1f2328">
+    <rect x="300" y="26" width="160" height="48" rx="24" fill="#f6f8fa" stroke="#57606a"/>
+    <text x="380" y="56" font-size="17" font-weight="600">Internet</text>
+
+    <rect x="270" y="116" width="220" height="68" rx="10" fill="#fff4e5" stroke="#bc4c00" stroke-width="2"/>
+    <text x="380" y="144" font-size="17" font-weight="600">Livebox (router)</text>
+    <text x="380" y="167" font-size="13">192.168.1.1 &#183; DHCP off</text>
+
+    <rect x="64" y="262" width="232" height="100" rx="10" fill="#dafbe1" stroke="#1a7f37" stroke-width="2"/>
+    <text x="180" y="292" font-size="17" font-weight="600">Raspberry Pi 3</text>
+    <text x="180" y="316" font-size="13">Pi-hole: DHCP + DNS</text>
+    <text x="180" y="340" font-size="13">192.168.1.48 (Ethernet)</text>
+
+    <rect x="464" y="262" width="232" height="100" rx="10" fill="#ddf4ff" stroke="#0969da" stroke-width="2"/>
+    <text x="580" y="292" font-size="17" font-weight="600">Devices</text>
+    <text x="580" y="316" font-size="13">computers, phones, camera, TV</text>
+    <text x="580" y="340" font-size="13">192.168.1.50 to .150</text>
+
+    <text x="380" y="312" font-size="12" fill="#1a7f37">gives IP address</text>
+    <text x="380" y="348" font-size="12" fill="#1a7f37">and DNS server</text>
+  </g>
+</svg>

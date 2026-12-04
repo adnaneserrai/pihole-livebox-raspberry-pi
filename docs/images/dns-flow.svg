@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="300" viewBox="0 0 760 300" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <rect width="760" height="300" rx="12" fill="#ffffff" stroke="#d0d7de"/>
+  <g stroke="#57606a" stroke-width="2" fill="none">
+    <path d="M190 96 H292"/>
+    <path d="M470 96 H562"/>
+    <path d="M380 130 V204"/>
+  </g>
+  <g fill="#57606a">
+    <path d="M296 96 l-12 -6 v12 z"/>
+    <path d="M566 96 l-12 -6 v12 z"/>
+    <path d="M380 208 l-6 -12 h12 z"/>
+  </g>
+  <g text-anchor="middle" fill="#1f2328">
+    <rect x="40" y="62" width="150" height="68" rx="10" fill="#ddf4ff" stroke="#0969da" stroke-width="2"/>
+    <text x="115" y="102" font-size="17" font-weight="600">Device</text>
+
+    <rect x="296" y="62" width="174" height="68" rx="10" fill="#dafbe1" stroke="#1a7f37" stroke-width="2"/>
+    <text x="383" y="91" font-size="17" font-weight="600">Pi-hole</text>
+    <text x="383" y="114" font-size="13">is the domain listed?</text>
+
+    <rect x="566" y="62" width="154" height="68" rx="10" fill="#f6f8fa" stroke="#57606a" stroke-width="2"/>
+    <text x="643" y="91" font-size="17" font-weight="600">Upstream DNS</text>
+    <text x="643" y="114" font-size="13">1.1.1.2 / 1.0.0.2</text>
+
+    <rect x="270" y="208" width="220" height="60" rx="10" fill="#ffebe9" stroke="#cf222e" stroke-width="2"/>
+    <text x="380" y="234" font-size="16" font-weight="600">Blocked</text>
+    <text x="380" y="255" font-size="13">answer: 0.0.0.0</text>
+
+    <text x="243" y="84" font-size="12">query</text>
+    <text x="516" y="84" font-size="12">no</text>
+    <text x="400" y="173" font-size="12">yes</text>
+  </g>
+</svg>

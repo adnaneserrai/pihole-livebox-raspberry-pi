@@ -1,0 +1,25 @@
+# Pi-hole backups and exports (they contain device names and MAC addresses)
+*.zip
+*.tar.gz
+pi-hole_*_teleporter_*
+gravity.db
+pihole.toml
+
+# Screenshots and logs
+*.log
+*.png
+*.jpg
+*.jpeg
+
+# Reviewed images used by the documentation
+!docs/images/*.png
+!docs/images/*.jpg
+
+# Secrets
+.env
+*.key
+*.pem
+
+# Misc
+.DS_Store
+Thumbs.db
