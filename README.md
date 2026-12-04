@@ -8,6 +8,8 @@ It also lists **every problem encountered** and how it was solved.
 
 **New here? Start with the [tutorial](TUTORIAL.md).**
 
+![Pi-hole web interface on this setup: DHCP server enabled, range 192.168.1.50 to 192.168.1.150](docs/images/pihole-dhcp-settings.png)
+
 ▶ Want to see the Pi-hole dashboard first? It is shown at
 [8:00 in the video](https://www.youtube.com/watch?v=SW60E18m6EM&t=480s) by Fransosiche that this setup is based on.
 

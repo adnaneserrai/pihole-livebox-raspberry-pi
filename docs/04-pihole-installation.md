@@ -42,6 +42,8 @@ curl -sSL https://install.pi-hole.net | bash
 
 ### To avoid in the DNS list
 
+![Pi-hole installer: upstream DNS provider selection](images/installer-upstream-dns.png)
+
 The three **Quad9** entries (filtered, unfiltered, ECS).
 Quad9 has withdrawn its service from users in France.
 See [Upstream DNS](05-upstream-dns.md).

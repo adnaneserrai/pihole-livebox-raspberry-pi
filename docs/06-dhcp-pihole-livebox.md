@@ -159,6 +159,8 @@ Temporary static IP to get the Internet back:
 | Default gateway | `192.168.1.1` |
 | Preferred DNS | `192.168.1.48` |
 
+![Windows IPv4 settings with a temporary static IP address](images/windows-temporary-ip.png)
+
 Set it back to **automatic** afterwards.
 
 ### 4. Pi-hole DHCP did not answer

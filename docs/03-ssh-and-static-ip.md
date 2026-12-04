@@ -81,6 +81,8 @@ sudo nmcli con up "NAME"
 
 On the **Edit Connection** screen with `IPv4 CONFIGURATION <Manual>`:
 
+![nmtui with the mistake: address without /24 and empty gateway](images/nmtui-static-ip.png)
+
 | Field | Wrong | Right |
 |---|---|---|
 | Addresses | `192.168.1.48` | `192.168.1.48/24` |

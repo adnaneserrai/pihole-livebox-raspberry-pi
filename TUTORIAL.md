@@ -88,6 +88,10 @@ curl -sSL https://install.pi-hole.net | bash
 ```
 
 In the installer, pick the `eth0` interface and keep the default blocklist.
+At the upstream DNS screen, pick **Cloudflare (DNSSEC)**, not one of the Quad9 entries:
+
+![Pi-hole installer: upstream DNS provider selection](docs/images/installer-upstream-dns.png)
+
 Then set your own admin password:
 
 ```bash
@@ -125,6 +129,11 @@ nslookup doubleclick.net 192.168.1.48
 
 **Expected result:** `0.0.0.0`.
 
+To browse through Pi-hole from this computer only, set it as the preferred DNS server
+in the adapter's IPv4 settings, and set it back to automatic after the test:
+
+![Windows IPv4 settings with 192.168.1.48 as preferred DNS server](docs/images/windows-dns-setting.png)
+
 ## Step 7: Switch the whole network to Pi-hole
 
 ▶ [In the video at 10:11](https://www.youtube.com/watch?v=SW60E18m6EM&t=611s). The video turns off the router DHCP first.
@@ -154,6 +163,10 @@ sudo pihole-FTL --config dhcp.active true
 sudo systemctl restart pihole-FTL
 sudo ss -ulpn | grep ':67'
 ```
+
+   In the web interface, **Settings**, **DHCP** shows the same values:
+
+![Pi-hole DHCP settings: server enabled, range and router address](docs/images/pihole-dhcp-settings.png)
 
 3. Only once a `pihole-FTL` line appears, turn off the Livebox DHCP:
    **Advanced settings**, **Network**, **DHCP**, untick **Enable DHCP server**, **Save**.
