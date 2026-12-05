@@ -42,7 +42,7 @@ address as the DNS server. Every DNS query therefore goes through Pi-hole.
 | Query | Pi-hole answer |
 |---|---|
 | Ad domain | `0.0.0.0` (blocked) |
-| Normal domain | Real IP address, obtained from Cloudflare |
+| Normal domain | Real IP address, obtained through Unbound then Cloudflare (encrypted) |
 
 ---
 
@@ -61,6 +61,7 @@ address as the DNS server. Every DNS query therefore goes through Pi-hole.
 | 8 | [Tests and checks](docs/08-tests-and-checks.md) | Proving that everything works |
 | 9 | [Troubleshooting](docs/09-troubleshooting.md) | Every problem encountered |
 | 10 | [Security and privacy](docs/10-security-and-privacy.md) | Limits, logs, password |
+| 11 | [Encrypted DNS with Unbound](docs/11-encrypted-dns-unbound.md) | DoT to Cloudflare, proof with tcpdump |
 
 ---
 

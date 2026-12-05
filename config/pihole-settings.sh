@@ -11,6 +11,8 @@ DHCP_START="192.168.1.50"
 DHCP_END="192.168.1.150"
 ROUTER_IP="192.168.1.1"
 LEASE_TIME="24h"
+# Direct upstream. With Unbound over DoT (docs/11-encrypted-dns-unbound.md), use:
+# UPSTREAMS='["127.0.0.1#5335"]'
 UPSTREAMS='["1.1.1.2","1.0.0.2"]'
 # Set to "true" to enable Pi-hole DHCP. Left to "false" as a precaution.
 ENABLE_DHCP="false"

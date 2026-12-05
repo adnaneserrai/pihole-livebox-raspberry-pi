@@ -86,7 +86,8 @@ Without encryption, the Internet provider sees the domain names you request.
 | It can block a domain through DNS | Harder |
 
 Pi-hole does not do DoT or DoH to the upstream on its own.
-An extra tool is needed on the Pi: **Unbound** (with DoT) or a DoH proxy.
+An extra tool is needed on the Pi. Here: **Unbound** as a DoT relay to Cloudflare.
+Setup and proof: [Encrypted DNS with Unbound](11-encrypted-dns-unbound.md).
 
 Notes:
 
@@ -96,5 +97,4 @@ Notes:
 
 ## Ideas for later
 
-- Add Unbound or DoT encryption.
 - Compare response times in **Settings**, **DNS** after a few days.

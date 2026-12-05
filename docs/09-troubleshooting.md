@@ -48,6 +48,38 @@ Every problem encountered during the setup, with its cause and fix.
 | Red status for a list | Download failed | Check the address (**Raw** button), run `pihole -g` again |
 | Memory climbing | Too many domains for 1 GB of RAM | Remove the heaviest list |
 
+## Unbound (encrypted DNS)
+
+| Symptom | Cause | Fix |
+|---|---|---|
+| `can't bind socket: Address already in use … port 53` | Unbound started with its default configuration, on Pi-hole's port | Create `dot-cloudflare.conf` (port 5335), then `sudo systemctl restart unbound` |
+| `Start request repeated too quickly` | Too many failed starts in a row | Fix the config, then `sudo systemctl reset-failed unbound` and restart |
+| `Sudo is disabled on this machine` | Command typed on Windows instead of the Pi | Connect first with `ssh user@192.168.1.48` |
+| Pi-hole stops resolving after changing the upstream | Unbound stopped or misconfigured | Rollback: `dns.upstreams '["1.1.1.2","1.0.0.2"]'` |
+
+## Pi Ethernet link
+
+| Symptom | Cause | Fix |
+|---|---|---|
+| PCs lose Ethernet after the router restarts | The Pi's link stayed down: no DHCP server left on the network | See below |
+
+The kernel log shows the drop:
+
+```bash
+sudo journalctl -k --since "YYYY-MM-DD 12:00" --no-pager | grep -iE 'eth0|link' | tail -n 20
+```
+
+`Link is Down` with no `Link is Up` afterwards means the Pi is off the network.
+Check the cable, the router port and the power supply:
+
+```bash
+vcgencmd get_throttled
+```
+
+`throttled=0x0`: the power supply is fine.
+While the Pi is also the DHCP server, its failure stops new leases for the whole network.
+Keep the rollback below at hand.
+
 ## DHCP
 
 | Symptom | Cause | Fix |
